@@ -1,0 +1,66 @@
+baseURL = "https://r10d1n.github.io/"
+languageCode = "es-ES"
+title = "R10D1N — Ciberseguridad"
+theme = "PaperMod"
+paginate = 10
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+
+[params]
+  author = "R10D1N"
+  description = "Blog de ciberseguridad: vulnerabilidades, herramientas de hacking, tutoriales, análisis de malware y noticias del sector."
+  keywords = ["ciberseguridad", "hacking", "pentest", "CVE", "malware", "OSINT", "infosec"]
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  defaultTheme = "dark"
+  disableThemeToggle = false
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "R10D1N"
+    Content = "Investigación y divulgación de ciberseguridad en español. CVEs, herramientas, técnicas ofensivas/defensivas, malware y noticias del sector."
+
+  [params.socialIcons]
+    [[params.socialIcons]]
+      name = "github"
+      url = "https://github.com/r10d1n"
+    [[params.socialIcons]]
+      name = "linkedin"
+      url = "https://linkedin.com/in/r10d1n"
+    [[params.socialIcons]]
+      name = "instagram"
+      url = "https://instagram.com/r10d1n_sec"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    identifier = "categories"
+    name = "Categorías"
+    url = "/categories/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "Buscar"
+    url = "/search/"
+    weight = 40
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
