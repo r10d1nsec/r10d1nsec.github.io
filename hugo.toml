@@ -25,8 +25,7 @@ buildFuture = false
     Title = "R10D1N"
     Content = "Investigación y divulgación de ciberseguridad en español. CVEs, herramientas, técnicas ofensivas/defensivas, malware y noticias del sector."
 
-  [params.socialIcons]
-    [[params.socialIcons]]
+  [[params.socialIcons]]
       name = "github"
       url = "https://github.com/r10d1nsec"
     [[params.socialIcons]]
