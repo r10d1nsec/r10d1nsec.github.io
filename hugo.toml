@@ -1,4 +1,4 @@
-baseURL = "https://r10d1n.github.io/"
+baseURL = "https://r10d1nsec.github.io/"
 languageCode = "es-ES"
 title = "R10D1N — Ciberseguridad"
 theme = "PaperMod"
@@ -28,7 +28,7 @@ buildFuture = false
   [params.socialIcons]
     [[params.socialIcons]]
       name = "github"
-      url = "https://github.com/r10d1n"
+      url = "https://github.com/r10d1nsec"
     [[params.socialIcons]]
       name = "linkedin"
       url = "https://linkedin.com/in/r10d1n"
